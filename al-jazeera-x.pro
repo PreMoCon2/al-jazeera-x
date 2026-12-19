@@ -8,7 +8,8 @@ SOURCES += src/main.cpp src/newsmodel.cpp
 HEADERS += src/newsmodel.h
 RESOURCES += branding.qrc
 
-DISTFILES += al-jazeera-x.desktop \
+DISTFILES += LICENSE \
+             al-jazeera-x.desktop \
              rpm/al-jazeera-x.spec \
              qml/al-jazeera-x.qml \
              qml/BrandCover.qml \

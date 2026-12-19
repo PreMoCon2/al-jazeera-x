@@ -2,7 +2,7 @@ Name: al-jazeera-x
 Version: 0.1.1
 Release: 1
 Summary: Al Jazeera X
-License: LicenseRef-PrivatePreview
+License: LicenseRef-AlJazeeraX
 Group: Applications/Internet
 Source0: %{name}-%{version}.tar.bz2
 BuildRequires: pkgconfig(sailfishapp)
@@ -28,6 +28,7 @@ A native Sailfish OS reader for the public Al Jazeera news feed.
 %qmake5_install
 
 %files
+%license LICENSE
 %{_bindir}/%{name}
 %{_datadir}/%{name}
 %{_datadir}/applications/%{name}.desktop
