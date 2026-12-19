@@ -1,0 +1,8 @@
+*.pro.user*
+.sfdk/
+RPMS/
+Makefile
+*.o
+moc_*.cpp
+qrc_*.cpp
+/al-jazeera-x

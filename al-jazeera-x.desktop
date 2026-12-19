@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Al Jazeera X
+Comment=Browse headlines and save stories from Al Jazeera
+Icon=al-jazeera-x
+Exec=al-jazeera-x
+Categories=Network;News;
+
+[X-Sailjail]
+OrganizationName=local.aljazeerax
+ApplicationName=AlJazeeraX
+Permissions=Internet
